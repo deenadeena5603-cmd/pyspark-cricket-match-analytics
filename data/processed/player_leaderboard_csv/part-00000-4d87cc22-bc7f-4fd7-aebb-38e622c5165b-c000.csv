@@ -1,0 +1,9 @@
+player_id,player_name,team,role,innings,total_runs,total_balls,dismissals,high_score,total_fours,total_sixes,batting_avg,overall_strike_rate,team_rank
+P01,Virat Kohli,RCB,Batsman,2,195,117,1,113,20,8,195.0,166.67,1
+P07,Suryakumar Yadav,MI,Batsman,2,165,80,1,91,16,11,165.0,206.25,1
+P02,Rohit Sharma,MI,Batsman,2,153,92,1,104,16,6,153.0,166.3,2
+P05,KL Rahul,LSG,Wicketkeeper,2,145,93,2,77,13,5,72.5,155.91,1
+P06,Ravindra Jadeja,CSK,All-Rounder,2,116,70,2,64,9,5,58.0,165.71,1
+P03,MS Dhoni,CSK,Wicketkeeper,2,83,38,0,45,5,8,83.0,218.42,2
+P08,Faf du Plessis,RCB,Batsman,1,61,40,1,61,6,2,61.0,152.5,2
+P04,Jasprit Bumrah,MI,Bowler,1,12,8,1,12,1,1,12.0,150.0,3
